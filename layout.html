@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; object-src 'none'; img-src data:; connect-src 'none'; font-src data:; style-src 'unsafe-inline'; script-src 'sha256-%%HASH%%'; form-action 'none'; base-uri 'none'">
+<title>Version Desk · Webnomous</title>
+<meta name="description" content="Compare npm package versions with GitHub releases, see download counts, and save a Markdown brief. Works offline with a local JSON report.">
+<link rel="icon" href="%%MARK%%">
+<style>%%STYLE%%</style>
+</head>
+<body>
+<header><div class="wrap brand">
+  <div class="identity"><img src="%%MARK%%" width="34" height="27" alt="">Webnomous</div>
+  <nav aria-label="Report actions">
+    <input type="file" id="picker" accept=".json,application/json" hidden>
+    <button id="open" aria-label="Open a local JSON report">%%OPEN%%<span>Open <span class="wide">report</span></span></button>
+    <button id="save" class="dark" aria-label="Download all packages as Markdown">%%SAVE%%<span>Save brief</span></button>
+  </nav>
+</div></header>
+<main class="wrap">
+  <p id="status" role="alert" hidden></p>
+  <div class="head">
+    <h1>Version Desk</h1>
+    <div class="cutline"><span class="kicker">Snapshot</span><time id="stamp"></time></div>
+  </div>
+  <div class="deck">
+    <aside aria-label="Package list">
+      <div class="listhead">
+        <h2>Packages</h2>
+        <div id="score"></div>
+      </div>
+      <div class="filters" role="group" aria-label="Filter packages">
+        <button aria-pressed="true" id="all">All</button>
+        <button aria-pressed="false" id="review">Check tags</button>
+      </div>
+      <div id="rail"></div>
+      <details id="help">
+        <summary>How to read this</summary>
+        <p>The check compares the latest npm version in the file with a short list of GitHub releases.</p>
+        <p>It looks for the version alone, with a v, or with the package name or its short name. A matching name does not establish which code shipped.</p>
+        <p>When there is no match, look at the tag format and the repository. Some projects publish without creating a GitHub release.</p>
+        <p>Download counts cover every version and can include automated installs. Dates on the timeline show when a release record was updated.</p>
+      </details>
+    </aside>
+    <article id="page" aria-labelledby="current"></article>
+  </div>
+  <section class="toolbox" aria-label="Make a new report">
+    <div><h2>Check your own packages</h2>
+    <p>Run the collector with Node 22 or later. Open the resulting JSON file here. Files stay in this browser.</p></div>
+    <a href="https://github.com/webnomous/version-desk" target="_blank" rel="noopener noreferrer">Get the collector %%UP%%</a>
+  </section>
+</main>
+<footer class="wrap"><span>Version Desk 1.0 · Webnomous, LLC</span><span>npm and GitHub records via <a href="https://agentapigate.ai/" rel="noopener noreferrer" target="_blank">AgentAPIGate</a></span></footer>
+<div class="wrap"><details class="credits"><summary>Software and font licenses</summary><pre>%%RIGHTS%%</pre></details></div>
+<script>%%JS%%</script></body></html>

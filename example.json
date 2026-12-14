@@ -1,0 +1,422 @@
+{
+  "format": "version-desk/1",
+  "collected": "2026-12-14T04:24:37.728Z",
+  "rows": [
+    {
+      "name": "prettier",
+      "version": "3.10.3",
+      "repo": "prettier/prettier",
+      "releases": [
+        {
+          "tag": "3.10.3",
+          "updated": "2026-12-14T03:01:21.000Z"
+        },
+        {
+          "tag": "3.10.2",
+          "updated": "2026-12-03T08:37:46.000Z"
+        },
+        {
+          "tag": "3.10.1",
+          "updated": "2026-11-12T07:08:43.000Z"
+        },
+        {
+          "tag": "3.10.0",
+          "updated": "2026-11-11T12:40:50.000Z"
+        },
+        {
+          "tag": "3.9.10",
+          "updated": "2026-10-10T08:36:47.000Z"
+        },
+        {
+          "tag": "3.9.9",
+          "updated": "2026-09-23T06:33:12.000Z"
+        },
+        {
+          "tag": "3.9.8",
+          "updated": "2026-09-17T21:55:32.000Z"
+        },
+        {
+          "tag": "3.9.7",
+          "updated": "2026-09-16T08:27:53.000Z"
+        },
+        {
+          "tag": "3.9.6",
+          "updated": "2026-07-21T06:20:47.000Z"
+        },
+        {
+          "tag": "3.9.5",
+          "updated": "2026-07-09T16:22:50.000Z"
+        }
+      ],
+      "usage": {
+        "downloads": 831347190,
+        "start": "2026-11-13",
+        "end": "2026-12-12"
+      }
+    },
+    {
+      "name": "vite",
+      "version": "8.4.2",
+      "repo": "vitejs/vite",
+      "releases": [
+        {
+          "tag": "plugin-legacy@8.2.5",
+          "updated": "2026-12-10T10:31:33.000Z"
+        },
+        {
+          "tag": "v8.4.2",
+          "updated": "2026-12-10T10:40:36.000Z"
+        },
+        {
+          "tag": "v8.4.1",
+          "updated": "2026-12-02T03:21:59.000Z"
+        },
+        {
+          "tag": "v8.4.0",
+          "updated": "2026-11-26T11:05:04.000Z"
+        },
+        {
+          "tag": "create-vite@9.4.0",
+          "updated": "2026-11-26T10:59:41.000Z"
+        },
+        {
+          "tag": "v8.4.0-beta.2",
+          "updated": "2026-11-25T05:13:48.000Z"
+        },
+        {
+          "tag": "v8.4.0-beta.1",
+          "updated": "2026-11-16T07:18:47.000Z"
+        },
+        {
+          "tag": "v8.3.8",
+          "updated": "2026-11-11T02:46:37.000Z"
+        },
+        {
+          "tag": "v8.3.7",
+          "updated": "2026-11-09T11:39:56.000Z"
+        },
+        {
+          "tag": "v8.2.6",
+          "updated": "2026-11-09T10:57:55.000Z"
+        }
+      ],
+      "usage": {
+        "downloads": 1248144540,
+        "start": "2026-11-13",
+        "end": "2026-12-12"
+      }
+    },
+    {
+      "name": "astro",
+      "version": "7.5.1",
+      "repo": "withastro/astro",
+      "releases": [
+        {
+          "tag": "@astrojs/vite-plugin-astro@0.1.6",
+          "updated": "2026-12-11T17:07:51.000Z"
+        },
+        {
+          "tag": "@astrojs/sitemap@3.7.8",
+          "updated": "2026-12-11T17:07:48.000Z"
+        },
+        {
+          "tag": "@astrojs/cloudflare@15.0.0",
+          "updated": "2026-12-11T17:07:57.000Z"
+        },
+        {
+          "tag": "astro@7.5.1",
+          "updated": "2026-12-11T17:07:54.000Z"
+        },
+        {
+          "tag": "@astrojs/vue-renderer@0.1.4",
+          "updated": "2026-12-10T11:49:01.000Z"
+        },
+        {
+          "tag": "@astrojs/vue@7.1.7",
+          "updated": "2026-12-10T11:49:46.000Z"
+        },
+        {
+          "tag": "@astrojs/vite-plugin-astro@0.1.5",
+          "updated": "2026-12-10T11:49:04.000Z"
+        },
+        {
+          "tag": "@astrojs/vercel@12.0.1",
+          "updated": "2026-12-10T11:49:43.000Z"
+        },
+        {
+          "tag": "@astrojs/ts-plugin@1.11.1",
+          "updated": "2026-12-10T11:48:37.000Z"
+        },
+        {
+          "tag": "@astrojs/ts-content-mapper@0.2.1",
+          "updated": "2026-12-10T11:48:34.000Z"
+        }
+      ],
+      "usage": {
+        "downloads": 54787332,
+        "start": "2026-11-13",
+        "end": "2026-12-12"
+      }
+    },
+    {
+      "name": "zod",
+      "version": "4.6.7",
+      "repo": "colinhacks/zod",
+      "releases": [
+        {
+          "tag": "v4.6.7",
+          "updated": "2026-10-12T16:30:32.000Z"
+        },
+        {
+          "tag": "v4.6.6",
+          "updated": "2026-10-12T14:30:49.000Z"
+        },
+        {
+          "tag": "v4.6.5",
+          "updated": "2026-09-13T23:25:34.000Z"
+        },
+        {
+          "tag": "v4.6.4",
+          "updated": "2026-09-13T00:16:03.000Z"
+        },
+        {
+          "tag": "v4.6.3",
+          "updated": "2026-09-12T22:27:07.000Z"
+        },
+        {
+          "tag": "v4.6.2",
+          "updated": "2026-09-11T02:45:46.000Z"
+        },
+        {
+          "tag": "v4.6.1",
+          "updated": "2026-09-09T21:52:26.000Z"
+        },
+        {
+          "tag": "v4.6.0",
+          "updated": "2026-09-10T19:00:30.000Z"
+        },
+        {
+          "tag": "v4.5.4",
+          "updated": "2026-08-29T17:55:55.000Z"
+        },
+        {
+          "tag": "v4.5.3",
+          "updated": "2026-08-29T17:51:04.000Z"
+        }
+      ],
+      "usage": {
+        "downloads": 1976487274,
+        "start": "2026-11-13",
+        "end": "2026-12-12"
+      }
+    },
+    {
+      "name": "typescript",
+      "version": "7.0.2",
+      "repo": "microsoft/TypeScript",
+      "releases": [
+        {
+          "tag": "v7.1-rc",
+          "updated": "2026-12-08T23:59:02.000Z"
+        },
+        {
+          "tag": "vscode-typescript/v1.0.2",
+          "updated": "2026-11-06T16:43:43.000Z"
+        },
+        {
+          "tag": "v7.1-beta",
+          "updated": "2026-10-20T18:00:18.000Z"
+        },
+        {
+          "tag": "vscode-typescript/v1.0.1",
+          "updated": "2026-09-30T19:10:17.000Z"
+        },
+        {
+          "tag": "vscode-typescript/v1.0.0",
+          "updated": "2026-09-28T23:22:40.000Z"
+        },
+        {
+          "tag": "v7.0.2",
+          "updated": "2026-08-20T18:09:49.000Z"
+        },
+        {
+          "tag": "v6.0.3",
+          "updated": "2026-04-17T18:24:03.000Z"
+        },
+        {
+          "tag": "v6.0.2",
+          "updated": "2026-03-23T17:08:48.000Z"
+        },
+        {
+          "tag": "v6.0-rc",
+          "updated": "2026-03-23T17:08:08.000Z"
+        },
+        {
+          "tag": "v6.0-beta",
+          "updated": "2026-02-18T18:11:46.000Z"
+        }
+      ],
+      "usage": {
+        "downloads": 1930914461,
+        "start": "2026-11-13",
+        "end": "2026-12-12"
+      }
+    },
+    {
+      "name": "hono",
+      "version": "5.0.2",
+      "repo": "honojs/hono",
+      "releases": [
+        {
+          "tag": "v5.0.2",
+          "updated": "2026-12-12T13:29:57.000Z"
+        },
+        {
+          "tag": "v4.13.26",
+          "updated": "2026-12-12T13:23:15.000Z"
+        },
+        {
+          "tag": "v4.13.25",
+          "updated": "2026-12-12T13:03:04.000Z"
+        },
+        {
+          "tag": "@hono/lambda-edge@1.0.3",
+          "updated": "2026-12-12T13:23:14.000Z"
+        },
+        {
+          "tag": "@hono/aws-lambda@1.0.3",
+          "updated": "2026-12-12T13:23:13.000Z"
+        },
+        {
+          "tag": "v5.0.1",
+          "updated": "2026-12-10T07:18:06.000Z"
+        },
+        {
+          "tag": "v5.0.0",
+          "updated": "2026-12-08T02:22:51.000Z"
+        },
+        {
+          "tag": "v4.13.24",
+          "updated": "2026-12-08T01:17:59.000Z"
+        },
+        {
+          "tag": "v4.13.23",
+          "updated": "2026-11-26T21:24:03.000Z"
+        },
+        {
+          "tag": "v4.13.22",
+          "updated": "2026-11-25T00:07:00.000Z"
+        }
+      ],
+      "usage": {
+        "downloads": 495885779,
+        "start": "2026-11-13",
+        "end": "2026-12-12"
+      }
+    },
+    {
+      "name": "@astrojs/rss",
+      "version": "4.0.20",
+      "repo": "withastro/astro",
+      "releases": [
+        {
+          "tag": "@astrojs/vite-plugin-astro@0.1.6",
+          "updated": "2026-12-11T17:07:51.000Z"
+        },
+        {
+          "tag": "@astrojs/sitemap@3.7.8",
+          "updated": "2026-12-11T17:07:48.000Z"
+        },
+        {
+          "tag": "@astrojs/cloudflare@15.0.0",
+          "updated": "2026-12-11T17:07:57.000Z"
+        },
+        {
+          "tag": "astro@7.5.1",
+          "updated": "2026-12-11T17:07:54.000Z"
+        },
+        {
+          "tag": "@astrojs/vue-renderer@0.1.4",
+          "updated": "2026-12-10T11:49:01.000Z"
+        },
+        {
+          "tag": "@astrojs/vue@7.1.7",
+          "updated": "2026-12-10T11:49:46.000Z"
+        },
+        {
+          "tag": "@astrojs/vite-plugin-astro@0.1.5",
+          "updated": "2026-12-10T11:49:04.000Z"
+        },
+        {
+          "tag": "@astrojs/vercel@12.0.1",
+          "updated": "2026-12-10T11:49:43.000Z"
+        },
+        {
+          "tag": "@astrojs/ts-plugin@1.11.1",
+          "updated": "2026-12-10T11:48:37.000Z"
+        },
+        {
+          "tag": "@astrojs/ts-content-mapper@0.2.1",
+          "updated": "2026-12-10T11:48:34.000Z"
+        }
+      ],
+      "usage": {
+        "downloads": 5559356,
+        "start": "2026-11-13",
+        "end": "2026-12-12"
+      }
+    },
+    {
+      "name": "@astrojs/react",
+      "version": "7.1.10",
+      "repo": "withastro/astro",
+      "releases": [
+        {
+          "tag": "@astrojs/vite-plugin-astro@0.1.6",
+          "updated": "2026-12-11T17:07:51.000Z"
+        },
+        {
+          "tag": "@astrojs/sitemap@3.7.8",
+          "updated": "2026-12-11T17:07:48.000Z"
+        },
+        {
+          "tag": "@astrojs/cloudflare@15.0.0",
+          "updated": "2026-12-11T17:07:57.000Z"
+        },
+        {
+          "tag": "astro@7.5.1",
+          "updated": "2026-12-11T17:07:54.000Z"
+        },
+        {
+          "tag": "@astrojs/vue-renderer@0.1.4",
+          "updated": "2026-12-10T11:49:01.000Z"
+        },
+        {
+          "tag": "@astrojs/vue@7.1.7",
+          "updated": "2026-12-10T11:49:46.000Z"
+        },
+        {
+          "tag": "@astrojs/vite-plugin-astro@0.1.5",
+          "updated": "2026-12-10T11:49:04.000Z"
+        },
+        {
+          "tag": "@astrojs/vercel@12.0.1",
+          "updated": "2026-12-10T11:49:43.000Z"
+        },
+        {
+          "tag": "@astrojs/ts-plugin@1.11.1",
+          "updated": "2026-12-10T11:48:37.000Z"
+        },
+        {
+          "tag": "@astrojs/ts-content-mapper@0.2.1",
+          "updated": "2026-12-10T11:48:34.000Z"
+        }
+      ],
+      "usage": {
+        "downloads": 16424675,
+        "start": "2026-11-13",
+        "end": "2026-12-12"
+      }
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+Version Desk / Example collection on 14 December 2026 UTC
+
+Upper estimate for 6 packages is $0.009000.
+HTTP 200  registry.npm.package  $0.000500
+HTTP 200  registry.npm.downloads  $0.000500
+HTTP 200  github.repo.releases  $0.000500
+HTTP 200  registry.npm.package  $0.000500
+HTTP 200  registry.npm.downloads  $0.000500
+HTTP 200  github.repo.releases  $0.000500
+HTTP 200  registry.npm.package  $0.000500
+HTTP 200  registry.npm.downloads  $0.000500
+HTTP 200  github.repo.releases  $0.000500
+HTTP 200  registry.npm.package  $0.000500
+HTTP 200  registry.npm.downloads  $0.000500
+HTTP 200  github.repo.releases  $0.000500
+HTTP 200  registry.npm.package  $0.000500
+HTTP 200  registry.npm.downloads  $0.000500
+HTTP 200  github.repo.releases  $0.000500
+HTTP 200  registry.npm.package  $0.000500
+HTTP 200  registry.npm.downloads  $0.000500
+HTTP 200  github.repo.releases  $0.000500
+18 HTTP data responses • $0.009000 reported • 6/6 tag matches
+
+Upper estimate for 2 packages is $0.003000.
+HTTP 200  registry.npm.package  $0.000500
+HTTP 200  registry.npm.downloads  $0.000500
+HTTP 200  github.repo.releases  $0.000500
+HTTP 200  registry.npm.package  $0.000500
+HTTP 200  registry.npm.downloads  $0.000500
+HTTP 200  github.repo.releases  $0.000500
+6 HTTP data responses • $0.003000 reported • 0/2 tag matches
+
