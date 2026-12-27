@@ -60,9 +60,15 @@ test('portable report includes only selected fields with its matching CSP hash',
   r.rows[0].releases[0].notes='should-vanish'
   const html=render(r)
   assert.doesNotMatch(html,/should-vanish|example.org\/irrelevant|%%[A-Z]+%%/)
-  const scripts=Array.from(html.matchAll(/<script>([^]*?)<\/script>/g))
-  assert.equal(scripts.length,1)
-  const hash=createHash('sha256').update(scripts[0][1]).digest('base64')
+  // Check the renderer's fixed template, without trying to parse HTML with a regex.
+  const opening='<script>', closing='</script>'
+  const lower=html.toLowerCase()
+  assert.equal(lower.split('<script').length,2)
+  assert.equal(lower.split('</script').length,2)
+  const start=html.indexOf(opening), end=html.indexOf(closing)
+  assert.ok(start>=0 && end>start+opening.length)
+  const script=html.slice(start+opening.length,end)
+  const hash=createHash('sha256').update(script).digest('base64')
   assert.ok(html.includes("script-src 'sha256-"+hash+"'"))
   assert.ok(html.includes("connect-src 'none'"))
 })
